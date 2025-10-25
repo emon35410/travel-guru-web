@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "name": "Cox's Bazar",
+        "image": "https://i.ibb.co/qMJV9QFZ/Cox-s-Bazar.jpg",
+        "description": "Cox’s Bazar is the world’s longest natural sandy beach. \nIt stretches over 120 km along the Bay of Bengal. \nVisitors enjoy sunbathing, swimming, and beach walks. \nLocal markets and seafood make the experience complete."
+    },
+    {
+        "id": 2,
+        "name": "Sreemangal",
+        "image": "https://i.ibb.co/Q7k9CHp2/Sreemongol.png",
+        "description": "Sreemangal is the tea capital of Bangladesh. \nIt is covered with lush green tea gardens and forests. \nThe area is famous for its biodiversity and bird watching. \nVisitors can enjoy tribal culture and local cuisine."
+    },
+    {
+        "id": 3,
+        "name": "Sundarbans",
+        "image": "https://i.ibb.co/4wRzx470/sundorbon.png",
+        "description": "The Sundarbans is the largest mangrove forest in the world. \nIt is home to the famous Royal Bengal Tigers. \nRivers, creeks, and wildlife make it a natural wonder. \nBoat tours and eco-tourism are popular activities."
+    },
+    {
+        "id": 4,
+        "name": "Bandarban",
+        "image": "https://i.ibb.co/kfFQM63/Bandarban.jpg",
+        "description": "Bandarban is a hilly district with stunning landscapes. \nWaterfalls, rivers, and tribal villages attract tourists. \nIt is ideal for trekking and adventure trips. \nCultural experiences with local tribes are a must."
+    },
+    {
+        "id": 5,
+        "name": "Saint Martin's Island",
+        "image": "https://i.ibb.co/VWZgnd1k/saint-martin.jpg",
+        "description": "Saint Martin’s Island is the only coral island in Bangladesh. \nIts crystal clear waters and sandy beaches are mesmerizing. \nFishing and seafood are local highlights. \nA perfect destination for relaxation and snorkeling."
+    },
+    {
+        "id": 6,
+        "name": "Rangamati",
+        "image": "https://i.ibb.co/yFpPyHPb/Rangamati.jpg",
+        "description": "Rangamati is famous for its beautiful Kaptai Lake. \nHills and tribal culture make it a scenic destination. \nBoating and trekking are popular activities. \nIt offers a peaceful escape from city life."
+    },
+    {
+        "id": 7,
+        "name": "Kuakata",
+        "image": "https://i.ibb.co/nM39TwMM/Kuakata.jpg",
+        "description": "Kuakata is called the 'Daughter of the Sea'. \nIt offers views of both sunrise and sunset over the Bay of Bengal. \nThe long sandy beach is perfect for strolls and photography. \nLocal fish markets and culture enhance the visit."
+    },
+    {
+        "id": 8,
+        "name": "Paharpur",
+        "image": "https://i.ibb.co/QFFzphGL/Paharpur.jpg",
+        "description": "Paharpur hosts the UNESCO World Heritage site, Somapura Mahavihara. \nAncient Buddhist architecture fascinates historians. \nExcavated ruins give insight into past civilizations. \nVisitors enjoy exploring the vast archaeological complex."
+    },
+    {
+        "id": 9,
+        "name": "Mahasthangarh",
+        "image": "https://i.ibb.co/RpsyjL5R/Mohassthanghor.jpg",
+        "description": "Mahasthangarh is one of the earliest urban archaeological sites in Bangladesh. \nIt dates back to at least the 3rd century BC. \nRuins include fortifications, temples, and artifacts. \nIt offers a deep dive into ancient history."
+    },
+    {
+        "id": 10,
+        "name": "Lalbagh Fort",
+        "image": "https://i.ibb.co/5XHLPqXM/Lalbagh-Fort-Dhaka-Bangladesh-For-the-best-of.jpg",
+        "description": "Lalbagh Fort is a 17th-century Mughal fort complex in Dhaka. \nIt features beautiful gardens and Mughal architecture. \nThe fort has historical significance and tourist appeal. \nGuided tours and photography are popular activities."
+    }
+]
