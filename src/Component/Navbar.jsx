@@ -16,11 +16,12 @@ const Navbar = () => {
     return (
         <nav className="flex flex-wrap items-center justify-between mx-3 md:w-11/12 md:mx-auto">
             {/* Logo */}
-            <div className="mt-7">
-                <img src={logo} alt="Logo" className="h-10 md:h-12" />
-            </div>
+            <Link to="/">
+                <div className="mt-7 hover:cursor-pointer">
+                    <img src={logo} alt="Logo" className="h-10 md:h-12" />
+                </div></Link>
 
-            
+
             <div className="relative flex items-center mt-4 md:mt-7 w-full md:w-auto order-3 md:order-none">
                 <input
                     type="text"
@@ -32,12 +33,12 @@ const Navbar = () => {
                 </button>
             </div>
 
-            
+
             <div className="text-white mt-7 md:flex hidden">
                 <ul className="flex items-center gap-5">{links}</ul>
             </div>
 
-            
+
             <div className="dropdown mt-7 text-white md:hidden">
                 <div tabIndex={0} role="button" className="btn btn-ghost">
                     <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -52,7 +53,7 @@ const Navbar = () => {
                 </ul>
             </div>
 
-            
+
             <div className="mt-7">
                 <Link className="px-4 py-2 rounded-md font-medium hover:bg-blue-600 border-0 bg-[#F9A51A]">
                     Login

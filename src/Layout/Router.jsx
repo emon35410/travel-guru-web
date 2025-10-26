@@ -2,6 +2,7 @@ import React from 'react';
 import { createBrowserRouter } from "react-router";
 import Root from './Root';
 import Home from '../Component/Home';
+import DestinationBooking from '../Component/DestinationBooking';
 
 
 const router = createBrowserRouter([
@@ -10,9 +11,14 @@ const router = createBrowserRouter([
     Component:Root,
     children:[
         {
-            index: true,
+            index: "/",
             Component: Home,
-            loader: ()=> fetch("destinations.json")
+            loader: async () => (await fetch("/destinations.json")).json()
+        },
+        {
+          path:"/destination/:id",
+          element:<DestinationBooking></DestinationBooking>,
+          loader: async () => (await fetch("/destinations.json")).json()
         }
     ]
   },
