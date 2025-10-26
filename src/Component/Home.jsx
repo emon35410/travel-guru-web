@@ -68,7 +68,7 @@ const Home = () => {
     console.log(activeCard)
 
     return (
-        <div className='w-11/12 mx-auto mt-10 flex flex-col md:mt-33 md:grid md:grid-cols-12 gap-6'>
+        <div className='w-11/12 page-enter mx-auto mt-10 flex flex-col md:mt-33 md:grid md:grid-cols-12 gap-6'>
             {/* ✅ Left Text with CSS animations */}
             <div className='space-y-6 col-span-4'>
                 <h1
@@ -123,13 +123,13 @@ const Home = () => {
                 <div className='flex gap-7 ml-10 mb-5 mt-4'>
                     <div
                         onClick={scrollLeft}
-                        className='bg-white p-5 rounded-full hover:cursor-pointer transition-all duration-300 hover:scale-110 hover:bg-[#F9A51A] active:scale-90'
+                        className='bg-white text-gray-900 p-5 rounded-full hover:cursor-pointer transition-all duration-300 hover:scale-110 hover:bg-[#F9A51A] active:scale-90'
                     >
                         <MdArrowBackIos />
                     </div>
                     <div
                         onClick={scrollRight}
-                        className='bg-white p-5 rounded-full hover:cursor-pointer transition-all duration-300 hover:scale-110 hover:bg-[#F9A51A] active:scale-90'
+                        className='bg-white text-gray-900  p-5 rounded-full hover:cursor-pointer transition-all duration-300 hover:scale-110 hover:bg-[#F9A51A] active:scale-90'
                     >
                         <MdArrowForwardIos />
                     </div>
