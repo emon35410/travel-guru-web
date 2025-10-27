@@ -1,37 +1,105 @@
-import { div } from 'framer-motion/client';
 import React from 'react';
 import { Link } from 'react-router';
 import Navbar from '../Navbar';
+import ElectricBorder from '../Animation/ElectricBorder';
 
 const Signup = () => {
     return (
-        <div className='min-h-screen bg-white'>
+        <div className='min-h-screen bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900'>
             <header>
-                <Navbar lightMode={true}></Navbar>
+                <Navbar lightMode={false} />
             </header>
             <main>
-                <div className='flex justify-center items-center md:min-h-screen'>
-                    <div className="card  bg-base-100 w-full max-w-sm shrink-0 shadow-2xl py-5">
-                        <form onSubmit="" className="card-body ">
-                            <h1 className='text-2xl font-semibold my-2 text-center'>Login Your Account</h1>
-                            <fieldset className="fieldset">
+                <div className='flex justify-center items-center min-h-[calc(100vh-80px)] px-15 py-6'>
+                    <ElectricBorder
+                        color="#80aaff"
+                        speed={0.5}
+                        chaos={0.3}
+                        thickness={3}
+                        style={{ borderRadius: 10 }}
+                    >
+                        <div className="w-full max-w-sm bg-gray-800/90 backdrop-blur-sm rounded-2xl shadow-2xl  p-8">
+                            <h1 className='text-3xl font-bold mb-6 text-center text-white'>
+                                Register Your Account
+                            </h1>
+                            <form onSubmit="" className="space-y-5">
                                 {/* Name */}
-                                <label className=" font-semibold">Your Name</label>
-                                <input name='name' required type="text" className="input" placeholder="Enter Your Name" />
+                                <div>
+                                    <label className="block text-gray-300 font-semibold mb-2">
+                                        Your Name
+                                    </label>
+                                    <input 
+                                        name='name' 
+                                        required 
+                                        type="text" 
+                                        className="w-full px-4 py-3 bg-gray-700/50 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-400 transition-all" 
+                                        placeholder="Enter Your Name" 
+                                    />
+                                </div>
+
                                 {/* Photo URL */}
-                                <label className=" font-semibold">Photo URL</label>
-                                <input name='photo' required type="text" className="input" placeholder="Enter Your Photo URL" />
+                                <div>
+                                    <label className="block text-gray-300 font-semibold mb-2">
+                                        Photo URL
+                                    </label>
+                                    <input 
+                                        name='photo' 
+                                        required 
+                                        type="text" 
+                                        className="w-full px-4 py-3 bg-gray-700/50 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-400 transition-all" 
+                                        placeholder="Enter Your Photo URL" 
+                                    />
+                                </div>
+
                                 {/* Email */}
-                                <label className=" font-semibold">Email address</label>
-                                <input name='email' required type="email" className="input" placeholder="Enter Your Email Address" />
+                                <div>
+                                    <label className="block text-gray-300 font-semibold mb-2">
+                                        Email Address
+                                    </label>
+                                    <input 
+                                        name='email' 
+                                        required 
+                                        type="email" 
+                                        className="w-full px-4 py-3 bg-gray-700/50 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-400 transition-all" 
+                                        placeholder="Enter Your Email Address" 
+                                    />
+                                </div>
+
                                 {/* Password */}
-                                <label className="font-semibold">Password</label>
-                                <input name='password' required type="password" className="input" placeholder="Password" />
-                                <button type='submit' className="btn btn-neutral mt-4">Register</button>
-                                <p className='text-[#706F6F] text-center mt-2 font-semibold'>Already Have an Account ?<Link to="/login" className='text-[#F75B5F]'>Login</Link></p>
-                            </fieldset>
-                        </form>
-                    </div>
+                                <div>
+                                    <label className="block text-gray-300 font-semibold mb-2">
+                                        Password
+                                    </label>
+                                    <input 
+                                        name='password' 
+                                        required 
+                                        type="password" 
+                                        className="w-full px-4 py-3 bg-gray-700/50 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-400 transition-all" 
+                                        placeholder="Enter Your Password" 
+                                    />
+                                </div>
+
+                                {/* Submit Button */}
+                                <button 
+                                    type='submit' 
+                                    className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition-all duration-300 hover:scale-105 active:scale-95 shadow-lg hover:shadow-blue-500/50 mt-6"
+                                >
+                                    Register
+                                </button>
+
+                                {/* Login Link */}
+                                <p className='text-gray-400 text-center mt-4'>
+                                    Already Have an Account?{' '}
+                                    <Link 
+                                        to="/login" 
+                                        className='text-blue-400 hover:text-blue-300 font-semibold transition-colors'
+                                    >
+                                        Login
+                                    </Link>
+                                </p>
+                            </form>
+                        </div>
+                    </ElectricBorder>
                 </div>
             </main>
         </div>

@@ -2,6 +2,7 @@ import React, { useRef, useState } from 'react';
 import { MdArrowBackIos, MdArrowForwardIos } from 'react-icons/md';
 import { Link, useLoaderData } from 'react-router';
 import "../Component/CSS/Home.css"
+import CircularText from './Animation/CircularText ';
 
 const Home = () => {
     const TravelData = useLoaderData();
@@ -12,7 +13,12 @@ const Home = () => {
     if (!TravelData || TravelData.length === 0) {
         return (
             <div className="text-white text-center mt-20 text-2xl">
-                Loading your destinations...
+                <CircularText
+                    text="INTERSTELLER*INCEPTION"
+                    onHover="speedUp"
+                    spinDuration={10}
+                    className="custom-class"
+                />
             </div>
         );
     }
@@ -65,7 +71,6 @@ const Home = () => {
     };
 
     const activeCard = TravelData[activeIndex];
-    console.log(activeCard)
 
     return (
         <div className='w-11/12 page-enter mx-auto mt-10 flex flex-col md:mt-33 md:grid md:grid-cols-12 gap-6'>
