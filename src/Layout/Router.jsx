@@ -5,12 +5,15 @@ import Home from '../Component/Home';
 import DestinationBooking from '../Component/DestinationBooking';
 import Login from '../Component/loginSignup/Login';
 import Signup from '../Component/loginSignup/Signup';
+import ErrorPage from '../Component/ErrorPage';
+import HoterInfo from '../Component/loginSignup/HoterInfo';
 
 
 const router = createBrowserRouter([
   {
     path: "/",
     Component:Root,
+    errorElement: <ErrorPage></ErrorPage>,
     children:[
         {
             index: "/",
@@ -21,6 +24,11 @@ const router = createBrowserRouter([
           path:"/destination/:id",
           element:<DestinationBooking></DestinationBooking>,
           loader: async () => (await fetch("/destinations.json")).json()
+        },
+        {
+          path: "/destination/:id/:name",
+        Component:HoterInfo,
+        loader: async () => (await fetch("/hotel.json")).json()
         }
     ]
   },

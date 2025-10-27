@@ -1,0 +1,462 @@
+[
+    {
+        "id": 1,
+        "place": "Cox's Bazar",
+        "hotels": [
+            {
+                "name": "Sea View Resort",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.5,
+                "pricePerNight": 120,
+                "description": "A cozy beachfront resort with stunning sea views and modern amenities.",
+                "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+            },
+            {
+                "name": "Bay Breeze Hotel",
+                "guests": 2,
+                "bedrooms": 1,
+                "bathrooms": 1,
+                "rating": 4.0,
+                "pricePerNight": 80,
+                "description": "Comfortable rooms just a short walk from the beach and local markets.",
+                "image": "https://images.unsplash.com/photo-1501117716987-c8e7f872a9e7"
+            },
+            {
+                "name": "Ocean Pearl Inn",
+                "guests": 6,
+                "bedrooms": 3,
+                "bathrooms": 2,
+                "rating": 4.8,
+                "pricePerNight": 200,
+                "description": "Luxury inn with private balconies overlooking the Bay of Bengal.",
+                "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb"
+            },
+            {
+                "name": "Sandcastle Hotel",
+                "guests": 3,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.3,
+                "pricePerNight": 100,
+                "description": "A charming hotel near the beach with cozy interiors and friendly staff.",
+                "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "place": "Sreemangal",
+        "hotels": [
+            {
+                "name": "Tea Garden Retreat",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.6,
+                "pricePerNight": 90,
+                "description": "Stay amidst lush tea gardens with relaxing views and fresh air.",
+                "image": "https://images.unsplash.com/photo-1601758123927-5b1f0d3b0b6b"
+            },
+            {
+                "name": "Green Leaf Lodge",
+                "guests": 2,
+                "bedrooms": 1,
+                "bathrooms": 1,
+                "rating": 4.2,
+                "pricePerNight": 60,
+                "description": "A quiet lodge perfect for bird watchers and nature lovers.",
+                "image": "https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0"
+            },
+            {
+                "name": "Tea Aroma Inn",
+                "guests": 3,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.4,
+                "pricePerNight": 75,
+                "description": "Cozy inn surrounded by tea gardens and serene landscapes.",
+                "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688"
+            },
+            {
+                "name": "Forest Edge Hotel",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 2,
+                "rating": 4.7,
+                "pricePerNight": 110,
+                "description": "Hotel at the edge of the forest with eco-friendly facilities.",
+                "image": "https://images.unsplash.com/photo-1560347876-aeef00ee58a1"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "place": "Sundarbans",
+        "hotels": [
+            {
+                "name": "Mangrove Eco Lodge",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.7,
+                "pricePerNight": 150,
+                "description": "Eco-friendly stay with guided wildlife tours in the Sundarbans.",
+                "image": "https://images.unsplash.com/photo-1576671084665-66099f9d4d84"
+            },
+            {
+                "name": "Tiger View Resort",
+                "guests": 6,
+                "bedrooms": 3,
+                "bathrooms": 2,
+                "rating": 4.9,
+                "pricePerNight": 220,
+                "description": "Luxury resort offering river views and tiger spotting experiences.",
+                "image": "https://images.unsplash.com/photo-1559599189-1b47b3a9c88c"
+            },
+            {
+                "name": "Riverbank Inn",
+                "guests": 3,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.5,
+                "pricePerNight": 140,
+                "description": "Stay near the river with boat tours and nature exploration.",
+                "image": "https://images.unsplash.com/photo-1576679174314-8b5e88cfa3b5"
+            },
+            {
+                "name": "Sundar Eco Stay",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 2,
+                "rating": 4.6,
+                "pricePerNight": 160,
+                "description": "Eco lodge offering guided tours of mangroves and wildlife.",
+                "image": "https://images.unsplash.com/photo-1582719478170-5d75f9ec9325"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "place": "Bandarban",
+        "hotels": [
+            {
+                "name": "Hilltop Resort",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 2,
+                "rating": 4.8,
+                "pricePerNight": 130,
+                "description": "Resort on the hills with scenic views and trekking access.",
+                "image": "https://images.unsplash.com/photo-1587502536263-6bb10d1b7f8f"
+            },
+            {
+                "name": "Tribal Village Inn",
+                "guests": 2,
+                "bedrooms": 1,
+                "bathrooms": 1,
+                "rating": 4.3,
+                "pricePerNight": 70,
+                "description": "Cultural stay inside a tribal village with authentic local experience.",
+                "image": "https://images.unsplash.com/photo-1584995257243-95df14e2c0f7"
+            },
+            {
+                "name": "Mountain Breeze Hotel",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 2,
+                "rating": 4.5,
+                "pricePerNight": 120,
+                "description": "Hotel with mountain views, perfect for adventure seekers.",
+                "image": "https://images.unsplash.com/photo-1582719478170-5d75f9ec9325"
+            },
+            {
+                "name": "Waterfall View Resort",
+                "guests": 3,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.6,
+                "pricePerNight": 110,
+                "description": "Stay near waterfalls with serene surroundings and nature trails.",
+                "image": "https://images.unsplash.com/photo-1549421263-8f0e8b785ee4"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "place": "Saint Martin's Island",
+        "hotels": [
+            {
+                "name": "Coral View Guesthouse",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.5,
+                "pricePerNight": 120,
+                "description": "Guesthouse with easy access to coral reefs and sandy beaches.",
+                "image": "https://images.unsplash.com/photo-1561955234-1162ab1d0ed1"
+            },
+            {
+                "name": "Island Breeze Hotel",
+                "guests": 2,
+                "bedrooms": 1,
+                "bathrooms": 1,
+                "rating": 4.2,
+                "pricePerNight": 80,
+                "description": "Simple hotel ideal for relaxation and enjoying local seafood.",
+                "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb"
+            },
+            {
+                "name": "Blue Lagoon Inn",
+                "guests": 3,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.4,
+                "pricePerNight": 100,
+                "description": "Charming inn with sea-facing rooms and snorkeling options.",
+                "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688"
+            },
+            {
+                "name": "Seaside Retreat",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 2,
+                "rating": 4.6,
+                "pricePerNight": 140,
+                "description": "Luxury retreat with private beach access and seafood delicacies.",
+                "image": "https://images.unsplash.com/photo-1560347876-aeef00ee58a1"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "place": "Rangamati",
+        "hotels": [
+            {
+                "name": "Lake View Resort",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 2,
+                "rating": 4.7,
+                "pricePerNight": 110,
+                "description": "Resort with stunning Kaptai Lake views and boating options.",
+                "image": "https://images.unsplash.com/photo-1560347876-aeef00ee58a1"
+            },
+            {
+                "name": "Hillside Lodge",
+                "guests": 2,
+                "bedrooms": 1,
+                "bathrooms": 1,
+                "rating": 4.3,
+                "pricePerNight": 70,
+                "description": "Peaceful lodge with trekking trails and scenic surroundings.",
+                "image": "https://images.unsplash.com/photo-1582719478170-5d75f9ec9325"
+            },
+            {
+                "name": "Kaptai Riverside Inn",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 2,
+                "rating": 4.5,
+                "pricePerNight": 100,
+                "description": "Stay near the lake with boating and fishing activities.",
+                "image": "https://images.unsplash.com/photo-1576679174314-8b5e88cfa3b5"
+            },
+            {
+                "name": "Forest Hill Resort",
+                "guests": 3,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.6,
+                "pricePerNight": 95,
+                "description": "Resort surrounded by hills and lush greenery for a calm getaway.",
+                "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "place": "Kuakata",
+        "hotels": [
+            {
+                "name": "Sunset Paradise Inn",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.6,
+                "pricePerNight": 100,
+                "description": "Beachfront inn with views of sunrise and sunset over the Bay of Bengal.",
+                "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb"
+            },
+            {
+                "name": "Daughter Sea Hotel",
+                "guests": 2,
+                "bedrooms": 1,
+                "bathrooms": 1,
+                "rating": 4.1,
+                "pricePerNight": 60,
+                "description": "Simple hotel ideal for beach walks and photography.",
+                "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+            },
+            {
+                "name": "Ocean View Resort",
+                "guests": 3,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.4,
+                "pricePerNight": 90,
+                "description": "Hotel with panoramic sea views and cozy rooms.",
+                "image": "https://images.unsplash.com/photo-1501117716987-c8e7f872a9e7"
+            },
+            {
+                "name": "Golden Sands Inn",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 2,
+                "rating": 4.5,
+                "pricePerNight": 110,
+                "description": "Resort with long sandy beach access and excellent local cuisine.",
+                "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "place": "Paharpur",
+        "hotels": [
+            {
+                "name": "Heritage Stay",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.5,
+                "pricePerNight": 90,
+                "description": "Stay close to the UNESCO site with guided tours available.",
+                "image": "https://images.unsplash.com/photo-1561955234-1162ab1d0ed1"
+            },
+            {
+                "name": "Ancient Vihara Inn",
+                "guests": 2,
+                "bedrooms": 1,
+                "bathrooms": 1,
+                "rating": 4.2,
+                "pricePerNight": 60,
+                "description": "Simple inn providing cultural and historical insights.",
+                "image": "https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0"
+            },
+            {
+                "name": "Excavation View Hotel",
+                "guests": 3,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.4,
+                "pricePerNight": 80,
+                "description": "Hotel offering views of archaeological digs and heritage sites.",
+                "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688"
+            },
+            {
+                "name": "Vihara Retreat",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 2,
+                "rating": 4.6,
+                "pricePerNight": 110,
+                "description": "Resort with peaceful surroundings near historical monuments.",
+                "image": "https://images.unsplash.com/photo-1560347876-aeef00ee58a1"
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "place": "Mahasthangarh",
+        "hotels": [
+            {
+                "name": "Archaeology Guesthouse",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.4,
+                "pricePerNight": 85,
+                "description": "Guesthouse near ancient ruins offering a historical stay.",
+                "image": "https://images.unsplash.com/photo-1561955234-1162ab1d0ed1"
+            },
+            {
+                "name": "Fort View Inn",
+                "guests": 2,
+                "bedrooms": 1,
+                "bathrooms": 1,
+                "rating": 4.1,
+                "pricePerNight": 55,
+                "description": "Stay with scenic views of Mahasthangarh and surrounding area.",
+                "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+            },
+            {
+                "name": "Heritage Lodge",
+                "guests": 3,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.3,
+                "pricePerNight": 75,
+                "description": "Comfortable lodge surrounded by historical landmarks.",
+                "image": "https://images.unsplash.com/photo-1501117716987-c8e7f872a9e7"
+            },
+            {
+                "name": "Ancient Fort Resort",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 2,
+                "rating": 4.5,
+                "pricePerNight": 105,
+                "description": "Resort with guided tours of fort ruins and local culture.",
+                "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb"
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "place": "Lalbagh Fort",
+        "hotels": [
+            {
+                "name": "Mughal Heritage Hotel",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.6,
+                "pricePerNight": 120,
+                "description": "Hotel inspired by Mughal architecture, near Lalbagh Fort.",
+                "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945"
+            },
+            {
+                "name": "Fortside Guesthouse",
+                "guests": 2,
+                "bedrooms": 1,
+                "bathrooms": 1,
+                "rating": 4.2,
+                "pricePerNight": 70,
+                "description": "Comfortable stay just a short walk from the historic fort.",
+                "image": "https://images.unsplash.com/photo-1601758123927-5b1f0d3b0b6b"
+            },
+            {
+                "name": "Mughal Garden Inn",
+                "guests": 3,
+                "bedrooms": 2,
+                "bathrooms": 1,
+                "rating": 4.4,
+                "pricePerNight": 95,
+                "description": "Cozy inn with garden views and traditional Mughal décor.",
+                "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688"
+            },
+            {
+                "name": "Lalbagh Riverside Resort",
+                "guests": 4,
+                "bedrooms": 2,
+                "bathrooms": 2,
+                "rating": 4.7,
+                "pricePerNight": 130,
+                "description": "Luxury resort with river views and modern amenities near Lalbagh Fort.",
+                "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb"
+            }
+        ]
+    }
+]

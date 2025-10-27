@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { useLoaderData, useNavigate, useParams } from 'react-router';
+import { Link, useLoaderData, useNavigate, useParams } from 'react-router';
 import SplitText from './Animation/SplitText';
 import ElectricBorder from './Animation/ElectricBorder';
 
@@ -66,7 +66,7 @@ const DestinationBooking = () => {
                 <SplitText
                     text={destination.description}
                     className="mt-5"
-                    delay={15}
+                    delay={7}
                     duration={0.6}
                     ease="power3.out"
                     splitType="chars"
@@ -76,18 +76,24 @@ const DestinationBooking = () => {
                     rootMargin="-100px"
                     textAlign="left"
                 />
-                <button
+                <Link
                     onClick={() => navigate(-1)}
                     className='inline-block mt-5 px-4 py-2 hover:cursor-pointer rounded-md font-medium hover:bg-blue-600 border-0 bg-[#F9A51A] transition-all duration-300 hover:scale-105 active:scale-95'
                 >
                     Go Back
-                </button>
+                </Link>
+                <Link
+                    to={`/destination/${id}/${destination.name}`}
+                    className='ml-5 inline-block mt-5 px-4 py-2 hover:cursor-pointer rounded-md font-medium hover:bg-blue-600 border-0 bg-[#F9A51A] transition-all duration-300 hover:scale-105 active:scale-95'
+                >
+                    Availavle Hotel
+                </Link>
             </div>
 
             <div className="flex items-center justify-center p-4">
                 <ElectricBorder
                     color="#80aaff"
-                    speed={0.5}
+                    speed={1}
                     chaos={0.3}
                     thickness={5}
                     style={{ borderRadius: 16 }}

@@ -2,6 +2,8 @@ import React from 'react';
 import Navbar from '../Navbar';
 import { Link } from 'react-router';
 import ElectricBorder from '../Animation/ElectricBorder';
+import { FcGoogle } from 'react-icons/fc';
+import { FaFacebook } from 'react-icons/fa';
 
 const Login = () => {
     return (
@@ -10,7 +12,7 @@ const Login = () => {
                 <Navbar lightMode={false} /> {/* Changed to dark mode */}
             </header>
             <main>
-                <div className='flex justify-center items-center min-h-[calc(100vh-80px)] px-4'>
+                <div className='flex justify-center items-center min-h-[calc(100vh-80px)] px-4 py-6'>
                     <ElectricBorder
                         color="#80aaff"
                         speed={0.5}
@@ -84,6 +86,18 @@ const Login = () => {
                                     </Link>
                                 </p>
                             </form>
+                            <div className='space-y-3 mt-3 '>
+                                <button onClick="" className='btn w-full btn-outline btn-primary flex items-center justify-center gap-2 text-sm sm:text-base'>
+                                    <FcGoogle size={20} />
+                                    <span>Continue with Google</span>
+                                </button>
+                            </div>
+                            <div className='space-y-3 mt-3 '>
+                                <button onClick="" className='btn w-full btn-outline btn-primary flex items-center justify-center gap-2 text-sm sm:text-base'>
+                                    <FaFacebook size={20} />
+                                    <span>Continue with Google</span>
+                                </button>
+                            </div>
                         </div>
                     </ElectricBorder>
                 </div>

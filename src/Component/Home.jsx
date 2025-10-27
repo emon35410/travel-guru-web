@@ -71,6 +71,7 @@ const Home = () => {
     };
 
     const activeCard = TravelData[activeIndex];
+    console.log(activeCard)
 
     return (
         <div className='w-11/12 page-enter mx-auto mt-10 flex flex-col md:mt-33 md:grid md:grid-cols-12 gap-6'>

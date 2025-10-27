@@ -7,10 +7,10 @@ import { AiOutlineSearch } from 'react-icons/ai';
 const Navbar = ({ lightMode = false }) => { // ✅ Add prop
     const links = (
         <>
-            <li><NavLink className="transition-all inline-block hover:text-blue-500 hover:scale-105 active:scale-95">News</NavLink></li>
-            <li><NavLink className="transition-all inline-block hover:text-blue-500 hover:scale-105 active:scale-95">Destination</NavLink></li>
-            <li><NavLink className="transition-all inline-block hover:text-blue-500 hover:scale-105 active:scale-95">Blog</NavLink></li>
-            <li><NavLink className="transition-all inline-block hover:text-blue-500 hover:scale-105 active:scale-95">Contact</NavLink></li>
+            <li><NavLink to="/" className="transition-all inline-block hover:text-blue-500 hover:scale-105 active:scale-95">News</NavLink></li>
+            <li><NavLink to="/" className="transition-all inline-block hover:text-blue-500 hover:scale-105 active:scale-95">Destination</NavLink></li>
+            <li><NavLink to="/" className="transition-all inline-block hover:text-blue-500 hover:scale-105 active:scale-95">Blog</NavLink></li>
+            <li><NavLink to="/" className="transition-all inline-block hover:text-blue-500 hover:scale-105 active:scale-95">Contact</NavLink></li>
         </>
     );
 
