@@ -7,6 +7,7 @@ import Login from '../Component/loginSignup/Login';
 import Signup from '../Component/loginSignup/Signup';
 import ErrorPage from '../Component/ErrorPage';
 import HoterInfo from '../Component/loginSignup/HoterInfo';
+import PrivateRoute from '../Component/PrivateRoute';
 
 
 const router = createBrowserRouter([
@@ -22,7 +23,9 @@ const router = createBrowserRouter([
         },
         {
           path:"/destination/:id",
-          element:<DestinationBooking></DestinationBooking>,
+          element:<PrivateRoute>
+            <DestinationBooking></DestinationBooking>
+          </PrivateRoute>,
           loader: async () => (await fetch("/destinations.json")).json()
         },
         {

@@ -21,7 +21,7 @@
                 "rating": 4.0,
                 "pricePerNight": 80,
                 "description": "Comfortable rooms just a short walk from the beach and local markets.",
-                "image": "https://images.unsplash.com/photo-1501117716987-c8e7f872a9e7"
+                "image": "https://images.unsplash.com/photo-1596692420044-363c12849e8d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=774"
             },
             {
                 "name": "Ocean Pearl Inn",
@@ -57,7 +57,7 @@
                 "rating": 4.6,
                 "pricePerNight": 90,
                 "description": "Stay amidst lush tea gardens with relaxing views and fresh air.",
-                "image": "https://images.unsplash.com/photo-1601758123927-5b1f0d3b0b6b"
+                "image": "https://plus.unsplash.com/premium_photo-1726579710883-7040d0e6d379?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870"
             },
             {
                 "name": "Green Leaf Lodge",
@@ -103,7 +103,7 @@
                 "rating": 4.7,
                 "pricePerNight": 150,
                 "description": "Eco-friendly stay with guided wildlife tours in the Sundarbans.",
-                "image": "https://images.unsplash.com/photo-1576671084665-66099f9d4d84"
+                "image": "https://www.fodors.com/images/pois-thumbs/Exterior-591337-0-full.jpg"
             },
             {
                 "name": "Tiger View Resort",
@@ -113,7 +113,7 @@
                 "rating": 4.9,
                 "pricePerNight": 220,
                 "description": "Luxury resort offering river views and tiger spotting experiences.",
-                "image": "https://images.unsplash.com/photo-1559599189-1b47b3a9c88c"
+                "image": "https://i.pinimg.com/736x/a5/e7/60/a5e76001296b261ee963d09a13d202a7.jpg"
             },
             {
                 "name": "Riverbank Inn",
@@ -123,7 +123,7 @@
                 "rating": 4.5,
                 "pricePerNight": 140,
                 "description": "Stay near the river with boat tours and nature exploration.",
-                "image": "https://images.unsplash.com/photo-1576679174314-8b5e88cfa3b5"
+                "image": "https://i.pinimg.com/1200x/ac/bf/87/acbf87b55516399f83e017f385177758.jpg"
             },
             {
                 "name": "Sundar Eco Stay",
@@ -133,7 +133,7 @@
                 "rating": 4.6,
                 "pricePerNight": 160,
                 "description": "Eco lodge offering guided tours of mangroves and wildlife.",
-                "image": "https://images.unsplash.com/photo-1582719478170-5d75f9ec9325"
+                "image": "https://i.pinimg.com/1200x/f6/52/b9/f652b9e6c19a77f256b045c93ca7f206.jpg"
             }
         ]
     },
@@ -149,7 +149,7 @@
                 "rating": 4.8,
                 "pricePerNight": 130,
                 "description": "Resort on the hills with scenic views and trekking access.",
-                "image": "https://images.unsplash.com/photo-1587502536263-6bb10d1b7f8f"
+                "image": "https://i.pinimg.com/1200x/79/7b/ad/797badb05c4755ac0ae64096a83aefed.jpg"
             },
             {
                 "name": "Tribal Village Inn",
@@ -159,7 +159,7 @@
                 "rating": 4.3,
                 "pricePerNight": 70,
                 "description": "Cultural stay inside a tribal village with authentic local experience.",
-                "image": "https://images.unsplash.com/photo-1584995257243-95df14e2c0f7"
+                "image": "https://i.pinimg.com/1200x/67/a9/d4/67a9d403e7e8343fdeb536c895db1b38.jpg"
             },
             {
                 "name": "Mountain Breeze Hotel",
@@ -169,7 +169,7 @@
                 "rating": 4.5,
                 "pricePerNight": 120,
                 "description": "Hotel with mountain views, perfect for adventure seekers.",
-                "image": "https://images.unsplash.com/photo-1582719478170-5d75f9ec9325"
+                "image": "https://i.pinimg.com/1200x/96/50/db/9650db7f6f3fc0d6e886beae72039d8f.jpg"
             },
             {
                 "name": "Waterfall View Resort",
@@ -179,7 +179,7 @@
                 "rating": 4.6,
                 "pricePerNight": 110,
                 "description": "Stay near waterfalls with serene surroundings and nature trails.",
-                "image": "https://images.unsplash.com/photo-1549421263-8f0e8b785ee4"
+                "image": "https://i.pinimg.com/736x/8b/76/22/8b7622451655e0c590257fe7403975fa.jpg"
             }
         ]
     },
@@ -195,7 +195,7 @@
                 "rating": 4.5,
                 "pricePerNight": 120,
                 "description": "Guesthouse with easy access to coral reefs and sandy beaches.",
-                "image": "https://images.unsplash.com/photo-1561955234-1162ab1d0ed1"
+                "image": "https://i.pinimg.com/736x/79/2a/e6/792ae6af58071a84cab8faaacfe6c4fc.jpg"
             },
             {
                 "name": "Island Breeze Hotel",
@@ -251,7 +251,7 @@
                 "rating": 4.3,
                 "pricePerNight": 70,
                 "description": "Peaceful lodge with trekking trails and scenic surroundings.",
-                "image": "https://images.unsplash.com/photo-1582719478170-5d75f9ec9325"
+                "image": "https://i.pinimg.com/1200x/e6/67/44/e667441e00daf4bb66de39ce74efd1da.jpg"
             },
             {
                 "name": "Kaptai Riverside Inn",
@@ -261,7 +261,7 @@
                 "rating": 4.5,
                 "pricePerNight": 100,
                 "description": "Stay near the lake with boating and fishing activities.",
-                "image": "https://images.unsplash.com/photo-1576679174314-8b5e88cfa3b5"
+                "image": "https://i.pinimg.com/1200x/32/b5/10/32b5100277271875fbac5efa43a1072a.jpg"
             },
             {
                 "name": "Forest Hill Resort",
@@ -307,7 +307,7 @@
                 "rating": 4.4,
                 "pricePerNight": 90,
                 "description": "Hotel with panoramic sea views and cozy rooms.",
-                "image": "https://images.unsplash.com/photo-1501117716987-c8e7f872a9e7"
+                "image": "https://i.pinimg.com/1200x/2c/16/33/2c1633b3d7f37db080958612ce2db2f9.jpg"
             },
             {
                 "name": "Golden Sands Inn",
@@ -333,7 +333,7 @@
                 "rating": 4.5,
                 "pricePerNight": 90,
                 "description": "Stay close to the UNESCO site with guided tours available.",
-                "image": "https://images.unsplash.com/photo-1561955234-1162ab1d0ed1"
+                "image": "https://i.pinimg.com/1200x/4a/bb/bf/4abbbf7fbd067682620b5f16896bb754.jpg"
             },
             {
                 "name": "Ancient Vihara Inn",
@@ -379,7 +379,7 @@
                 "rating": 4.4,
                 "pricePerNight": 85,
                 "description": "Guesthouse near ancient ruins offering a historical stay.",
-                "image": "https://images.unsplash.com/photo-1561955234-1162ab1d0ed1"
+                "image": "https://i.pinimg.com/1200x/4f/97/07/4f97070ed89f74482facb23ad2229f73.jpg"
             },
             {
                 "name": "Fort View Inn",
@@ -399,7 +399,7 @@
                 "rating": 4.3,
                 "pricePerNight": 75,
                 "description": "Comfortable lodge surrounded by historical landmarks.",
-                "image": "https://images.unsplash.com/photo-1501117716987-c8e7f872a9e7"
+                "image": "https://i.pinimg.com/1200x/b0/e9/1a/b0e91a183b1f386296d8e6ed08f9fa1c.jpg"
             },
             {
                 "name": "Ancient Fort Resort",
@@ -435,7 +435,7 @@
                 "rating": 4.2,
                 "pricePerNight": 70,
                 "description": "Comfortable stay just a short walk from the historic fort.",
-                "image": "https://images.unsplash.com/photo-1601758123927-5b1f0d3b0b6b"
+                "image": "https://i.pinimg.com/736x/c7/20/bf/c720bf9c12d55dc65b340d0df98cc979.jpg"
             },
             {
                 "name": "Mughal Garden Inn",

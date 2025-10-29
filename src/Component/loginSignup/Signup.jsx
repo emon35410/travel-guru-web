@@ -1,18 +1,70 @@
-import React from 'react';
-import { Link } from 'react-router';
+import React, { useState } from 'react';
+import { Link, useNavigate } from 'react-router'; // ✅ fixed react-router-dom import
 import Navbar from '../Navbar';
 import ElectricBorder from '../Animation/ElectricBorder';
 import { FcGoogle } from 'react-icons/fc';
 import { FaFacebook } from 'react-icons/fa';
 
+import { createUserWithEmailAndPassword, updateProfile, GoogleAuthProvider, signInWithPopup } from 'firebase/auth';
+import { auth } from '../../Firebase/firebase.init';
+
 const Signup = () => {
+    const [error, setError] = useState('');
+    const navigate = useNavigate();
+
+    // 🔹 Google provider
+    const googleProvider = new GoogleAuthProvider();
+
+    // 🔹 Handle Email/Password registration
+    const handleSignup = async (e) => {
+        e.preventDefault();
+        const form = e.target;
+        const name = form.name.value;
+        const photo = form.photo.value;
+        const email = form.email.value;
+        const password = form.password.value;
+
+        try {
+            // Create user
+            const userCredential = await createUserWithEmailAndPassword(auth, email, password);
+            const user = userCredential.user;
+
+            // Update profile with name & photo
+            await updateProfile(user, {
+                displayName: name,
+                photoURL: photo,
+            });
+
+            console.log('User Registered:', user);
+            setError('');
+            form.reset();
+            navigate('/'); // redirect after signup
+        } catch (err) {
+            console.error(err);
+            setError(err.message);
+        }
+    };
+
+    // 🔹 Handle Google sign-in
+    const handleGoogleSignIn = async () => {
+        try {
+            const result = await signInWithPopup(auth, googleProvider);
+            const user = result.user;
+            console.log('Google User:', user);
+            navigate('/');
+        } catch (err) {
+            console.error(err);
+            setError(err.message);
+        }
+    };
+
     return (
         <div className='min-h-screen bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900'>
             <header>
                 <Navbar lightMode={false} />
             </header>
             <main>
-                <div className='flex  justify-center items-center  px-5 py-10'>
+                <div className='flex justify-center items-center px-5 py-10'>
                     <ElectricBorder
                         color="#80aaff"
                         speed={0.5}
@@ -20,11 +72,18 @@ const Signup = () => {
                         thickness={3}
                         style={{ borderRadius: 10 }}
                     >
-                        <div className="  bg-gray-800/90  backdrop-blur-sm rounded-2xl shadow-2xl  p-6">
+                        <div className="bg-gray-800/90 backdrop-blur-sm rounded-2xl shadow-2xl p-6">
                             <h1 className='text-3xl font-bold mb-6 text-center text-white'>
                                 Register Your Account
                             </h1>
-                            <form onSubmit="" className="space-y-5">
+
+                            {/* 🔸 Error Message */}
+                            {error && (
+                                <p className='text-red-400 text-center mb-4'>{error}</p>
+                            )}
+
+                            {/* 🔸 Form */}
+                            <form onSubmit={handleSignup} className="space-y-5">
                                 {/* Name */}
                                 <div>
                                     <label className="block text-gray-300 font-semibold mb-2">
@@ -34,7 +93,7 @@ const Signup = () => {
                                         name='name'
                                         required
                                         type="text"
-                                        className="w-full px-4 py-3 bg-gray-700/50 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-400 transition-all"
+                                        className="w-full px-4 py-3 bg-gray-700/50 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 placeholder-gray-400"
                                         placeholder="Enter Your Name"
                                     />
                                 </div>
@@ -48,7 +107,7 @@ const Signup = () => {
                                         name='photo'
                                         required
                                         type="text"
-                                        className="w-full px-4 py-3 bg-gray-700/50 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-400 transition-all"
+                                        className="w-full px-4 py-3 bg-gray-700/50 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 placeholder-gray-400"
                                         placeholder="Enter Your Photo URL"
                                     />
                                 </div>
@@ -62,7 +121,7 @@ const Signup = () => {
                                         name='email'
                                         required
                                         type="email"
-                                        className="w-full px-4 py-3 bg-gray-700/50 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-400 transition-all"
+                                        className="w-full px-4 py-3 bg-gray-700/50 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 placeholder-gray-400"
                                         placeholder="Enter Your Email Address"
                                     />
                                 </div>
@@ -76,12 +135,12 @@ const Signup = () => {
                                         name='password'
                                         required
                                         type="password"
-                                        className="w-full px-4 py-3 bg-gray-700/50 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent placeholder-gray-400 transition-all"
+                                        className="w-full px-4 py-3 bg-gray-700/50 text-white rounded-lg border border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500 placeholder-gray-400"
                                         placeholder="Enter Your Password"
                                     />
                                 </div>
 
-                                {/* Submit Button */}
+                                {/* Submit */}
                                 <button
                                     type='submit'
                                     className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition-all duration-300 hover:scale-105 active:scale-95 shadow-lg hover:shadow-blue-500/50 mt-6"
@@ -100,16 +159,26 @@ const Signup = () => {
                                     </Link>
                                 </p>
                             </form>
-                            <div className='space-y-3 mt-3 '>
-                                <button onClick="" className='btn w-full btn-outline btn-primary flex items-center justify-center gap-2 text-sm sm:text-base'>
+
+                            {/* Google */}
+                            <div className='space-y-3 mt-3'>
+                                <button
+                                    onClick={handleGoogleSignIn}
+                                    className='btn w-full btn-outline btn-primary flex items-center justify-center gap-2 text-sm sm:text-base'
+                                >
                                     <FcGoogle size={20} />
                                     <span>Continue with Google</span>
                                 </button>
                             </div>
-                            <div className='space-y-3 mt-3 '>
-                                <button onClick="" className='btn w-full btn-outline btn-primary flex items-center justify-center gap-2 text-sm sm:text-base'>
+
+                            {/* Facebook (placeholder for future) */}
+                            <div className='space-y-3 mt-3'>
+                                <button
+                                    disabled
+                                    className='btn w-full btn-outline btn-primary flex items-center justify-center gap-2 text-sm sm:text-base opacity-50 cursor-not-allowed'
+                                >
                                     <FaFacebook size={20} />
-                                    <span>Continue with Google</span>
+                                    <span>Continue with Facebook (Coming Soon)</span>
                                 </button>
                             </div>
                         </div>

@@ -1,10 +1,28 @@
-// Navbar.jsx
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import logo from "../assets/Group 1330.png";
-import { Link, NavLink } from 'react-router';
+import { Link, NavLink, useNavigate } from 'react-router';
 import { AiOutlineSearch } from 'react-icons/ai';
+import { auth } from '../Firebase/firebase.init';
+import { onAuthStateChanged, signOut } from 'firebase/auth';
 
-const Navbar = ({ lightMode = false }) => { // ✅ Add prop
+const Navbar = ({ lightMode = false }) => {
+    const [user, setUser] = useState(null);
+    const navigate = useNavigate();
+
+    // 🔹 Check login state
+    useEffect(() => {
+        const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
+            setUser(currentUser);
+        });
+        return () => unsubscribe();
+    }, []);
+
+    // 🔹 Logout
+    const handleLogout = async () => {
+        await signOut(auth);
+        navigate('/login');
+    };
+
     const links = (
         <>
             <li><NavLink to="/" className="transition-all inline-block hover:text-blue-500 hover:scale-105 active:scale-95">News</NavLink></li>
@@ -14,7 +32,6 @@ const Navbar = ({ lightMode = false }) => { // ✅ Add prop
         </>
     );
 
-    // ✅ Dynamic text color
     const textColor = lightMode ? 'text-gray-950' : 'text-white';
     const borderColor = lightMode ? 'border-gray-300' : 'border-white';
     const placeholderColor = lightMode ? 'placeholder-gray-500' : 'placeholder-white';
@@ -25,10 +42,11 @@ const Navbar = ({ lightMode = false }) => { // ✅ Add prop
             {/* Logo */}
             <Link to="/">
                 <div className="mt-7 hover:cursor-pointer">
-                    <img src={logo} alt="Logo" className={`h-10 md:h-12 transition-all
-                        ${ lightMode 
-                    ? 'brightness-0 saturate-100' // Makes it black
-                    : ''}`}/>
+                    <img
+                        src={logo}
+                        alt="Logo"
+                        className={`h-10 md:h-12 transition-all ${lightMode ? 'brightness-0 saturate-100' : ''}`}
+                    />
                 </div>
             </Link>
 
@@ -64,14 +82,26 @@ const Navbar = ({ lightMode = false }) => { // ✅ Add prop
                 </ul>
             </div>
 
-            {/* Login Button */}
-            <div className="mt-7">
-                <Link 
-                    to="/login" 
-                    className="inline-block px-3 py-2 rounded-md font-medium hover:bg-blue-600 border-0 bg-[#F9A51A] text-white transition-all duration-300 hover:scale-105 active:scale-95"
-                >
-                    Login
-                </Link>
+            {/* ✅ Dynamic Login / Logout */}
+            <div className="mt-7 flex items-center gap-2">
+                {user ? (
+                    <>
+                        <span className="text-blue-300 font-medium hidden md:inline">{user.displayName || user.email}</span>
+                        <button
+                            onClick={handleLogout}
+                            className="inline-block px-3 py-2 rounded-md font-medium hover:bg-blue-600 border-0 bg-[#F9A51A] text-white transition-all duration-300 hover:scale-105 active:scale-95"
+                        >
+                            Logout
+                        </button>
+                    </>
+                ) : (
+                    <Link
+                        to="/login"
+                        className="inline-block px-3 py-2 rounded-md font-medium hover:bg-blue-600 border-0 bg-[#F9A51A] text-white transition-all duration-300 hover:scale-105 active:scale-95"
+                    >
+                        Login
+                    </Link>
+                )}
             </div>
         </nav>
     );
